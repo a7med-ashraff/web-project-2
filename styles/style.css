@@ -1,11 +1,89 @@
 body{
     margin: 0;
     padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#loginpagebody{
+    background-image: url(../images/aha.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#logintitle{
+    color: #E23148ff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
 }
 #logincard{
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px 20px;
+    padding: 70px;
     width: 25%;
+    margin-top: 250px;
+    border-radius: 20px;
+    border: 2px solid #220E29ff;
+}
+#inputbox {
+    position: relative;
+}
+label {
+    transition: 0.3s ease;
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0 5px;
+    background: white;
+    pointer-events: none;
+    margin-left: 15px;
+    font-size: 1rem;
+    color:#006466ff;
+}
+#passInput, #nameInput {
+    border-radius: 20px;
+    border: 1px solid rgb(188, 188, 188);
+    outline: none;
+    padding: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 320px;
+}
+#passInput:hover, #nameInput:hover{
+    border-color: #006466ff;
+}
+#passInput:focus ~ label,
+#nameInput:focus ~ label,
+#nameInput:not(:placeholder-shown) ~ label,
+#passInput:not(:placeholder-shown) ~ label {
+    top: 12px;
+    font-size: 0.85rem;
+    color: #E23148ff;
+}
+#loginbtn{
+    border: 1px solid #006466ff;
+    padding: 5px 10px;
+    color: #006466ff;
+    margin-top: 10px;
+    background-color: transparent;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: 320px;
+}
+#loginbtn:hover{
+    color: white;
+    background-color: #006466ff;
+
+}
+#loginbtn:active{
+    transform: scale(0.9);
+}
+hr{
+    background-color: #006466ff;
+    width: 320px;
+}
+#registerbtn{
+    color: #E23148ff;
+}
+#registerbtn:active{
+    color: rgb(161, 37, 54);
 }
