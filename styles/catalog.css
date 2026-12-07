@@ -1,0 +1,8 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#carouselExampleDark, .carousel, .carousel-overlay, .slide{
+    background-color: rgb(0, 0, 0);
+}
