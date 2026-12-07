@@ -4,7 +4,7 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 #loginpagebody{
-    background-image: url(../images/aha.jpg);
+    background-image: url(../Images/aha.jpg);
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -86,4 +86,22 @@ hr{
 }
 #registerbtn:active{
     color: rgb(161, 37, 54);
+}
+#carouselExampleDark{
+    background-image: url("../Images/cataloghero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#whatstrending{
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 85px;
+
+}
+
+.card-img-top{
+    aspect-ratio: 0.7;
+    object-fit: cover;
 }
