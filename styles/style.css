@@ -260,6 +260,28 @@ hr{
     margin-left: 85px;
 
 }
+#browseByGenre{
+    color: black;
+    font-weight: bold;
+    margin-top: 200px;
+    text-align: center;
+}
+.genre-card {
+    background-color: #e62323;
+    color: white;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.games-grid img {
+    width: 100%;
+    object-fit: cover;
+    border: 2px solid #222;
+}
 
 .card-img-top{
     aspect-ratio: 0.7;
