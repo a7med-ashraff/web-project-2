@@ -341,7 +341,7 @@ hr{
     text-align: center;
 }
 .genre-card {
-    background-color: #e62323;
+    background-color: #4B0082;
     color: white;
 }
 
@@ -361,3 +361,18 @@ hr{
     aspect-ratio: 0.7;
     object-fit: cover;
 }
+#buygamebtn{
+    background-color: #4B0082;
+    color: white;
+    border: 1px solid #4B0082;
+    transition: 0.3s ease;
+    cursor: pointer;
+    
+
+}
+#buygamebtn:hover{
+    background-color: transparent;
+    border: 1px solid #4B0082;
+    color: #4B0082;
+}
+
