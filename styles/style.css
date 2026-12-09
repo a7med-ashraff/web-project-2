@@ -329,7 +329,7 @@ hr{
     background-position: center;
 }
 #whatstrending{
-    color: #4B0082;
+    color: white;
     font-weight: bold;
     margin-top: 20px;
     margin-left: 85px;
@@ -377,7 +377,7 @@ hr{
 
 
 #enjoyswirl{
-    color: #4B0082;
+    color: white;
     font-weight: bold;
     margin-top: 150px;
     margin-left: 100px;
@@ -394,7 +394,7 @@ hr{
 }
 
 #enjoycarousel1{
-    background-image: url(../Images/cloudgaming.jpg);
+    background-image: url(../Images/cloudgaming.jpeg);
 }
 #enjoycarousel2{
     background-image: url(../Images/ecosystem.webp);
@@ -406,3 +406,29 @@ hr{
 #carouselExampleContent{
     margin: 0 3rem;
 }
+#carouseltext{
+    color: white;
+}
+#carouselbtn2{
+    margin-bottom: 150px;
+}
+#exploreproducts{
+    border: 1px solid white;
+    color: white;
+    text-align: center;
+    width: auto;
+    margin: 0 2rem 15rem 2rem;
+    padding: 4rem 1rem;
+}
+#exploreproducts a{
+    color:azure;
+    transition: 0.3s ease;
+    cursor: pointer;
+
+}
+#exploreproducts a:hover{
+    background-color: transparent;
+    border: 1px solid #4B0082;
+    color: #4B0082;
+}
+
