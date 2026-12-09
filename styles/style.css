@@ -329,34 +329,13 @@ hr{
     background-position: center;
 }
 #whatstrending{
-    color: black;
+    color: #4B0082;
     font-weight: bold;
     margin-top: 20px;
     margin-left: 85px;
 
 }
-#browseByGenre{
-    color: black;
-    font-weight: bold;
-    margin-top: 200px;
-    text-align: center;
-}
-.genre-card {
-    background-color: #4B0082;
-    color: white;
-}
 
-.games-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-}
-
-.games-grid img {
-    width: 100%;
-    object-fit: cover;
-    border: 2px solid #222;
-}
 
 .card-img-top{
     aspect-ratio: 0.7;
@@ -368,7 +347,6 @@ hr{
     border: 1px solid #4B0082;
     transition: 0.3s ease;
     cursor: pointer;
-    
 
 }
 #buygamebtn:hover{
@@ -404,3 +382,33 @@ hr{
     min-height: 100vh;
 }
 
+#enjoyswirl{
+    color: #4B0082;
+    font-weight: bold;
+    margin-top: 150px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+
+}
+#enjoycarousel1,
+#enjoycarousel2,
+#enjoycarousel3{
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    aspect-ratio: 730 / 410
+}
+
+#enjoycarousel1{
+    background-image: url(../Images/cloudgaming.jpg);
+}
+#enjoycarousel2{
+    background-image: url(../Images/ecosystem.webp);
+}
+#enjoycarousel3{
+    background-image: url(../Images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
+}
+
+#carouselExampleContent{
+    margin: 0 3rem;
+}
