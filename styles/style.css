@@ -381,6 +381,7 @@ hr{
     font-weight: bold;
     margin-top: 150px;
     margin-left: 100px;
+    margin-bottom: 100px;
 
 }
 #enjoycarousel1,
@@ -393,7 +394,13 @@ hr{
 }
 
 #enjoycarousel1{
-    background-image: url(https://cdn.mos.cms.futurecdn.net/v2/t:13,l:0,cw:730,ch:410,q:80,w:730/tz8GeLw2vSEYjz54FF2QqX.jpg);
+    background-image: url(../Images/cloudgaming.jpg);
+}
+#enjoycarousel2{
+    background-image: url(../Images/ecosystem.webp);
+}
+#enjoycarousel3{
+    background-image: url(../Images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
 }
 
 #carouselExampleContent{
