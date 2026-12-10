@@ -4,9 +4,7 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 #loginpagebody{
-    background:
-        linear-gradient(rgba(34, 14, 41, 0.42), rgba(34, 14, 41, 0.42)),
-        url(../images/liquid-marbling-paint-texture-background-fluid-painting-abstract-texture-intensive-color-mix-wallpaper.jpg);
+    background: url(../images/liquid-marbling-paint-texture-background-fluid-painting-abstract-texture-intensive-color-mix-wallpaper.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -359,7 +357,7 @@ hr{
     height: 50px;
     border: none;
     background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
-    font-size: 1rem;
+    font-size: 1.2rem;
     color: white;
     position: relative;
     z-index: 2;
@@ -374,8 +372,18 @@ hr{
     animation: gradient 5s ease infinite;
     background-position: right;
 }
+#browsegamesbtn:active{
+    letter-spacing: 0.1rem;
+}
 .homepagesection1{
     background-image: url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+.homepagesection2{
+    background-image: url(../images/faded_gallery-GuB2CI8-8JM-unsplash.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
