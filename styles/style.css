@@ -329,11 +329,10 @@ hr{
     background-position: center;
 }
 #whatstrending{
-    color: #4B0082;
+    color: white;
     font-weight: bold;
     margin-top: 20px;
-    margin-left: 85px;
-
+    margin-left: 4rem;
 }
 
 
@@ -383,12 +382,11 @@ hr{
 }
 
 #enjoyswirl{
-    color: #4B0082;
+    color: white;
     font-weight: bold;
     margin-top: 150px;
-    margin-left: 100px;
+    margin-left: 3rem;
     margin-bottom: 100px;
-
 }
 #enjoycarousel1,
 #enjoycarousel2,
@@ -400,7 +398,7 @@ hr{
 }
 
 #enjoycarousel1{
-    background-image: url(../Images/cloudgaming.jpg);
+    background-image: url(../Images/cloudgaming.jpeg);
 }
 #enjoycarousel2{
     background-image: url(../Images/ecosystem.webp);
