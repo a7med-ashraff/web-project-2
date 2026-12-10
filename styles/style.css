@@ -327,11 +327,10 @@ hr{
     background-position: center;
 }
 #whatstrending{
-    color: #4B0082;
+    color: white;
     font-weight: bold;
     margin-top: 20px;
-    margin-left: 85px;
-
+    margin-left: 4rem;
 }
 
 
@@ -391,12 +390,11 @@ hr{
 }
 
 #enjoyswirl{
-    color: #4B0082;
+    color: white;
     font-weight: bold;
     margin-top: 150px;
-    margin-left: 100px;
+    margin-left: 3rem;
     margin-bottom: 100px;
-
 }
 #enjoycarousel1,
 #enjoycarousel2,
@@ -408,7 +406,7 @@ hr{
 }
 
 #enjoycarousel1{
-    background-image: url(../Images/cloudgaming.jpg);
+    background-image: url(../Images/cloudgaming.jpeg);
 }
 #enjoycarousel2{
     background-image: url(../Images/ecosystem.webp);
@@ -419,4 +417,137 @@ hr{
 
 #carouselExampleContent{
     margin: 0 3rem;
+}
+
+
+.blur-img {
+    position: relative;
+    width: 100%;
+    height: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.background-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(15px);
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 150px;
+}
+
+.image-container {
+    height: 500px;
+    max-width: 60%;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: black;
+    border: 5px solid black;
+    transition: 0.3s ease;
+    overflow: hidden;
+
+}
+.image-container:hover{
+    border: 10px solid rgba(117, 117, 117, 0.507);
+}
+
+.foreground-image {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+.hero-text {
+    flex: 1;
+    color: white;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.hero-text h2 {
+    color: #4B0082;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    max-width: 500px;
+    color: #ffffff;
+}
+
+.hero-btn {
+    margin-top: 25px;
+    padding: 15px 35px;
+    background-color: #4B0082;
+    color: white;
+    border: 2px solid #4B0082;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.hero-btn {
+    margin-top: 25px;
+    padding: 10px 10px;
+    background-color: #4B0082;
+    color: white;
+    border: 2px solid #4B0082;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    min-width: 180px;
+    position: relative;
+}
+
+.btn-price {
+    display: none;
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: white;
+    transform: translateY(-4px);
+    color: #4B0082;
+}
+
+.hero-btn:hover .btn-text {
+    display: none;
+}
+
+.hero-btn:hover .btn-price {
+    display: inline;
 }
