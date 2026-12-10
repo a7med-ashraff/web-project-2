@@ -443,18 +443,22 @@ hr{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 60px;
+    gap: 150px;
 }
 
 .image-container {
     height: 500px;
     max-width: 60%;
-    padding: 12px;
-    background-color: white;
-    border: 5px solid white;
-    border-radius: 25px;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: black;
+    border: 5px solid black;
+    transition: 0.3s ease;
     overflow: hidden;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+
+}
+.image-container:hover{
+    border: 10px solid rgba(117, 117, 117, 0.507);
 }
 
 .foreground-image {
@@ -463,7 +467,7 @@ hr{
     width: auto;
     max-width: 100%;
     object-fit: contain;
-    border-radius: 12px;
+    border-radius: 30px;
 }
 
 .hero-text {
@@ -479,15 +483,13 @@ hr{
 }
 
 .hero-text h2 {
-    color: #E23148;
+    color: #4B0082;
     font-size: 30px;
-    letter-spacing: 4px;
     margin-bottom: 25px;
 }
 
 .hero-text p {
     font-size: 18px;
-    line-height: 1.8;
     max-width: 500px;
     color: #ffffff;
 }
@@ -495,13 +497,12 @@ hr{
 .hero-btn {
     margin-top: 25px;
     padding: 15px 35px;
-    background-color: #E23148;
+    background-color: #4B0082;
     color: white;
-    border: 2px solid #E23148;
+    border: 2px solid #4B0082;
     border-radius: 5px;
     font-size: 16px;
     font-weight: bold;
-    letter-spacing: 2px;
     cursor: pointer;
     transition: 0.3s;
 }
@@ -512,32 +513,35 @@ hr{
     transform: translateY(-4px);
 }
 
-@media (max-width: 900px) {
-    .blur-img {
-        height: auto;
-        min-height: 900px;
-        padding: 60px;
-    }
+.hero-btn {
+    margin-top: 25px;
+    padding: 10px 10px;
+    background-color: #4B0082;
+    color: white;
+    border: 2px solid #4B0082;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    min-width: 180px;
+    position: relative;
+}
 
-    .hero-content {
-        flex-direction: column;
-        text-align: center;
-    }
+.btn-price {
+    display: none;
+}
 
-    .image-container {
-        height: 450px;
-        max-width: 90%;
-    }
+.hero-btn:hover {
+    background-color: transparent;
+    color: white;
+    transform: translateY(-4px);
+    color: #4B0082;
+}
 
-    .hero-text {
-        text-align: center;
-    }
+.hero-btn:hover .btn-text {
+    display: none;
+}
 
-    .hero-text h1 {
-        font-size: 15px;
-    }
-
-    .hero-text p {
-        margin: auto;
-    }
+.hero-btn:hover .btn-price {
+    display: inline;
 }
