@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        Home
+        Home | Swirl
     </title>
     <link rel="stylesheet" href="../styles/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
 <body class="bg-black">
     <iframe src="header.html" frameborder="0" class="frameheader" ></iframe>
     <div class="row p-5 h-100 bg-black">
         <div class="homepagesection1 d-flex align-items-center justify-content-center text-center row text-start fs-1">
             <div class="col">
-                <h1 class="text-white font-monospace">
+                <h1 class="text-white font-monospace da">
                 <b>PLAY THE GAMES YOU WANT,
                 <br> WITH THE RIGHT PRICE.
                 </b>
@@ -38,6 +38,26 @@
     <br>
     <br>
     <br>
+      <div class="row p-5 h-100 bg-black">
+        <div class="homepagesection3 d-flex align-items-center justify-content-center text-center row text-start fs-1">
+            <div class="col">
+                <h1 class="text-white font-monospace">
+                <b>
+                    GEAR UP FOR THE NEXT LEVEL
+                </b>
+                </h1>
+                <p class="fs-6 text-white">
+                    Explore our collection of gaming peripherals and hardware, from precision-engineered mice to immersive headsets. Find the gear that matches your playstyle.
+                </p>
+                <p class="fs-6 text-white">
+                    Explore a wide range of gaming gear designed to elevate your experience. From high-performance keyboards and precision gaming mice to immersive headsets, powerful controllers, and essential accessories, discover everything you need to build your ideal setup. Whether you're upgrading your current equipment or starting fresh, find the perfect devices to match your style, needs, and budget.
+                </p>
+                <button class="rounded-pill m-1" id="swirlproductsbtn"><b>Explore Products </b></button>
+            </div>
+
+        </div>
+        
+    </div>
     <br>
     <br>
     <br>
@@ -53,21 +73,59 @@
                     Get more of what you love with Swirl Plus
                 </b>
                 </h1>
-                <p class="">
+                <p class="fs-6 text-white">
                     Discover new games to play every month, jump into online multiplayer with friends and get exclusive discounts — all benefits designed to bring you more of the things you love, every time you play.
                 </p>
             </div>
             <div class="col">
-                <button class="rounded-pill" id="browsegamesbtn"><b>Browse Games</b></button>
+                <p class="fs-6 text-white">
+                    With Swirl Plus or Premium you get access to more games from a huge on-demand library. Whether it's your go-to franchises and genres, games you always wanted to play or discovering new favorites by trying something completely different, there's always more to explore with the Game Catalog.
+                </p>
+                <button class="rounded-pill m-1" id="swirlplusbtn"><b>Swirl Plus</b></button>
+                <button class="rounded-pill m-1" id="swirlpremiumbtn"><b>Swirl Premium</b></button>
             </div>
         </div>
         
     </div>
-    <div class="p-5">
-        
+
+    <div class="h2 m-5"><h2 id="enjoyswirl">ENJOY MORE WAYS TO USE SWIRL</h2></div>
+        <div id="carouselExampleContent" class="carousel slide">
+        <div class="carousel-inner ">
+            <div class="carousel-item active">
+            <div id="enjoycarousel1" class="d-flex flex-column justify-content-center p-9 " style="min-height: 320px;">
+                <h3>Cloud Gaming</h3>
+                <p id="carouseltext" class="id fg-emphasis-secondary mb-3">Stream games from the cloud on mobile phones & tablets, TV, and VR headsets.</p>
+                <div><a class="btn-solid theme-primary" id="buygamebtn" href="#">Get started</a></div>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <div id="enjoycarousel2" class="d-flex flex-column justify-content-center text-center p-9 " style="min-height: 320px;">
+                <h3>Compatible Ecosystem</h3>
+                <p id="carouseltext" class="id fg-emphasis-secondary mb-3">Seemlessly link your devices to each other.</p>
+                <div><a class="btn-solid theme-success" id="buygamebtn" href="#">Learn more</a></div>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <div id="enjoycarousel3" class="d-flex flex-column justify-content-center text-end p-9 " style="min-height: 320px;">
+                <h3>Swirl Pro</h3>
+                <p id="carouseltext" class="id fg-emphasis-secondary mb-3">Get membership benefits, and never miss any offers.</p>
+                <div><a class="btn-solid theme-inverse" id="buygamebtn" href="#">Sign me up!</a></div>
+            </div>
+            </div>
+        </div>
+        <div id="carouselbtn2" class="d-flex justify-content-center gap-2">
+            <button class="btn-icon btn-sm m-1" type="button" data-bs-target="#carouselExampleContent" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="btn-icon btn-sm m-1" type="button" data-bs-target="#carouselExampleContent" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+            </button>
+        </div>
     </div>
     <iframe src="footer.html" frameborder="0" class="framefooter"></iframe>
     <script src="../js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 </html>

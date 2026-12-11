@@ -355,8 +355,8 @@ hr{
     width: 200px;
     height: 50px;
     border: none;
-    background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
-    font-size: 1.2rem;
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    font-size: 1rem;
     color: white;
     position: relative;
     z-index: 2;
@@ -368,11 +368,8 @@ hr{
 #browsegamesbtn:hover{
     transform: scale(0.95);
     transition-duration: 3s;
-    animation: gradient 5s ease infinite;
+    animation: 5s ease infinite;
     background-position: right;
-}
-#browsegamesbtn:active{
-    letter-spacing: 0.1rem;
 }
 .homepagesection1{
     background-image: url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
@@ -380,6 +377,13 @@ hr{
     background-position: center;
     background-repeat: no-repeat;
     min-height: 100vh;
+    transition: 0.8s ease;
+}
+.homepagesection1:hover{
+    border-radius: 30px;
+    transform: scale(0.93);
+    border: 3px solid silver;
+
 }
 .homepagesection2{
     background-image: url(../images/faded_gallery-GuB2CI8-8JM-unsplash.jpg);
@@ -387,8 +391,88 @@ hr{
     background-position: center;
     background-repeat: no-repeat;
     min-height: 100vh;
+    transition: 0.8s ease;
 }
+.homepagesection2:hover{
+    border-radius: 30px;
+    transform: scale(0.93);
+    border: 3px solid silver;
 
+}
+.homepagesection3{
+    background-image: url(../images/faded_gallery-VQPQHFr8KsQ-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    transition: 0.8s ease;
+}
+.homepagesection3:hover{
+    border-radius: 30px;
+    transform: scale(0.93);
+    border: 3px solid silver;
+
+}
+#swirlproductsbtn{
+    width: 200px;
+    height: 50px;
+    border: none;
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    font-size: 1rem;
+    color: white;
+    position: relative;
+    z-index: 2;
+    transition-duration: 3s;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.144);
+    background-size: 200% 200%;
+    cursor: pointer;
+}
+#swirlproductsbtn:hover{
+    transform: scale(0.95);
+    transition-duration: 3s;
+    animation: 5s ease infinite;
+    background-position: right;
+}
+#swirlplusbtn{
+    width: 200px;
+    height: 50px;
+    border: none;
+    background: radial-gradient(circle,rgba(255, 255, 255, 1) 0%, rgba(196, 196, 196, 1) 100%);
+    font-size: 1.2rem;
+    color: black;
+    position: relative;
+    z-index: 2;
+    transition-duration: 3s;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.144);
+    background-size: 200% 200%;
+    cursor: pointer;
+}
+#swirlpremiumbtn{
+    width: 200px;
+    height: 50px;
+    border: none;
+    background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    font-size: 1.2rem;
+    color: rgb(121, 103, 3);
+    position: relative;
+    z-index: 2;
+    transition-duration: 3s;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.144);
+    background-size: 200% 200%;
+    cursor: pointer;
+}
+#swirlplusbtn:hover{
+    transform: scale(0.95);
+    transition-duration: 3s;
+    animation: 5s ease infinite;
+    background-position: right;
+}
+#swirlpremiumbtn:hover{
+    transform: scale(0.95);
+    transition-duration: 3s;
+    animation: 5s ease infinite;
+    background-position: right;
+}
 #enjoyswirl{
     color: white;
     font-weight: bold;
