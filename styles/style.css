@@ -247,6 +247,27 @@ hr{
     width: 100%;
 }
 
+.currency-control {
+    display: flex;
+    align-items: center;
+}
+
+.currency-selector {
+    width: 76px;
+    padding: 6px 8px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: #111;
+    color: #eee;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.currency-selector:focus-visible {
+    outline: 2px solid #aaa;
+    outline-offset: 2px;
+}
+
 .main-footer {
     background: #080808;
     border-top: 1px solid #222;
@@ -1037,7 +1058,7 @@ main {
 }
 
 .subscription-plans {
-    margin: 0 auto;
+    justify-content: center;
 }
 
 .subscription-card {
@@ -1083,13 +1104,6 @@ main {
     color: #e5e5e5;
 }
 
-.subscription-card li::before {
-    content: "✓";
-    margin-right: 11px;
-    color: #ddd;
-    font-weight: 700;
-}
-
 .subscription-button {
     display: inline-flex;
     justify-content: center;
@@ -1103,7 +1117,7 @@ main {
     color: black;
     font-weight: 700;
     text-decoration: none;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition: 0.2s ease
 }
 
 .subscription-button:hover {
@@ -1118,141 +1132,89 @@ main {
     text-align: center;
 }
 
-/* Community page */
-.community-page {
-    padding: 48px 6%;
-    background: #09080b;
-    color: #fff;
+.info-page {
+    padding-bottom: 80px;
+    color: white;
+    background: #000;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.community-container {
-    max-width: 1100px;
+.info-hero {
+    display: flex;
+    min-height: 320px;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 48px;
+    padding: 48px 24px;
+    background-image: url(../images/faded_gallery-GuB2CI8-8JM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.info-hero h1 {
+    margin-bottom: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.info-hero > p:last-child {
+    margin-bottom: 0;
+    color: #c5c5c5;
+    font-size: 18px;
+}
+
+.info-content {
+    width: calc(100% - 48px);
+    max-width: 900px;
     margin: 0 auto;
 }
 
-.community-hero,
-.community-section-heading {
-    text-align: center;
-}
-
-.community-hero {
-    padding: 40px 20px 56px;
-    border-radius: 20px;
-    background: linear-gradient(180deg, #1d1428, #09080b);
-}
-
-.community-label {
-    color: #bf85e8;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-.community-hero h1 {
-    margin: 12px 0;
-    font-size: 42px;
-}
-
-.community-hero h1 span {
-    color: #bf85e8;
-}
-
-.community-intro,
-.community-section-heading > p:last-child,
-.community-card p,
-.community-note p {
-    color: #c5c5c5;
-    line-height: 1.6;
-}
-
-.community-intro {
-    max-width: 600px;
-    margin: 0 auto 20px;
-}
-
-.community-status {
-    display: inline-block;
-    padding: 9px 16px;
-    border: 1px solid #70458f;
-    border-radius: 20px;
-    background: #21152b;
-    color: #e4c9f5;
-}
-
-.community-preview {
-    padding: 48px 0;
-}
-
-.community-section-heading {
-    margin-bottom: 24px;
-}
-
-.community-section-heading h2 {
-    font-size: 32px;
-}
-
-.community-cards {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-
-.community-card {
-    flex: 1 1 240px;
-    padding: 18px;
-    border: 1px solid #30263a;
-    border-radius: 16px;
-    background: #15121a;
-    transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.community-card-image {
-    display: block;
-    width: 100%;
-    height: 150px;
-    border-radius: 10px;
-    object-fit: cover;
-}
-
-.community-card:hover {
-    transform: translateY(-4px);
-    border-color: #bf85e8;
-}
-
-.community-card h3 {
-    margin: 18px 0 8px;
-    font-size: 20px;
-}
-
-.community-card p {
-    margin: 0;
-}
-
-.community-note {
+.info-panel,
+.info-question {
+    margin-bottom: 20px;
     padding: 24px;
-    border-left: 3px solid #bf85e8;
-    border-radius: 8px;
-    background: #17121e;
-    text-align: center;
+    border: 1px solid #444;
+    border-radius: 10px;
+    background: #111;
 }
 
-.community-note h2 {
+.info-panel h2 {
+    margin-bottom: 12px;
     font-size: 24px;
 }
 
-.community-link {
-    display: inline-block;
-    margin-top: 8px;
-    color: #d6a8f3;
-    font-weight: bold;
-    transition: color 0.2s ease;
+.info-panel p,
+.info-question p {
+    margin-bottom: 0;
+    color: #d0d0d0;
+    line-height: 1.7;
 }
 
-.community-link:hover {
-    color: #fff;
+.info-panel p + p {
+    margin-top: 12px;
 }
 
-.community-link:focus-visible {
-    outline: 2px solid #bf85e8;
-    outline-offset: 4px;
+.info-page a {
+    color: #e2d5ec;
+}
+
+.info-question summary {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.info-question p {
+    margin-top: 14px;
+}
+
+.info-notice {
+    margin-bottom: 20px;
+    padding: 16px 20px;
+    border-left: 3px solid #aaa;
+    background: #161616;
+    color: #d0d0d0;
 }
