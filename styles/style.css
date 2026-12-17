@@ -646,6 +646,14 @@ body {
     background-color: #121212;
 }
 
+body#productscatalog {
+    background-color: #121212;
+}
+
+body#swirlheadphones {
+    background-color: #121212;
+}
+
 main {
     background-color: #121212;
     color: white;
@@ -775,73 +783,80 @@ button:hover {
 .hero-btn:hover .btn-price {
     display: inline;
 }
-#productH2{
-    margin: 0 0 1rem;
+.productFeatureTitle {
+    font-weight: bold;
     text-align: center;
-    color: white;
+    font-size: 35px;
 }
-#productP{
+
+.productFeatureDescription {
     text-align: center;
-    color: white;
+    font-size: 18px;
 }
-#productHeadphones{
+
+.productFeatureButton {
+    display: inline-block;
+    background-color: #2B1B45;
+    color: white;
+    padding: 12px;
+}
+
+.productFeature {
     position: relative;
     overflow: hidden;
-    padding: 2rem ;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    min-height: 42rem;
+    padding: 4rem 1rem;
     background: #080808;
+    text-align: center;
 }
-.productHeadphonesBackground{
+
+.productFeatureBackground {
     position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: blur(8px) brightness(0.52);
+    filter: blur(10px) brightness(0.42);
+    transform: scale(1.08);
 }
-.productHeadphonesOverlay{
+
+.productFeatureOverlay {
     position: relative;
-    z-index: 0;
-    overflow: hidden;
     width: 90%;
-    height: 45rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
+    max-width: 70rem;
+    margin: 0 auto;
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 1rem;
+    background: rgba(18, 18, 18, 0.82);
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
 }
-.productHeadphonesImage{
-    position: absolute;
+
+.productFeatureImage {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    max-width: 26rem;
+    max-height: 20rem;
+    object-fit: contain;
 }
-.productHeadphonesContent{
-    position: relative;
-    padding: 2rem;
-}
-#learnmorebtn{
-     width: 200px;
-    height: 50px;
-    border: none;
-    background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
-    font-size: 1rem;
+
+.productFeatureContent {
+    padding: 1rem;
+    text-align: center;
     color: white;
-    position: relative;
-    z-index: 2;
-    transition-duration: 3s;
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.144);
-    background-size: 200% 200%;
-    cursor: pointer;
 }
-#learnmore:hover{
-    transform: scale(0.95);
-    transition-duration: 3s;
-    animation: gradient 5s ease infinite;
-    background-position: right;
+
+.productFeatureButton {
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    border: 0;
+    font-weight: 600;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.productFeatureButton:hover {
+    background-color: #4a2d70;
+    transform: translateY(-2px);
 }
 
 
@@ -954,4 +969,13 @@ button:hover {
     color: #bdbdbd;
     margin-top: 15px;
     line-height: 1.6;
+}
+
+#exploreproducts {
+    max-width: 80rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 2px solid #bf85e8;
+    border-radius: 12px;
+    text-align: center;
 }
