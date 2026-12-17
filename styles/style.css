@@ -774,7 +774,6 @@ main {
 
 .features > p {
     color: #bdbdbd;
-    line-height: 1.6;
 }
 
 .feature-list {
@@ -797,7 +796,6 @@ main {
 .feature p {
     color: #bdbdbd;
     font-size: 14px;
-    line-height: 1.6;
 }
 
 .hero-btn:hover .btn-text {
@@ -992,7 +990,6 @@ main {
 .faq-item p {
     color: #bdbdbd;
     margin-top: 15px;
-    line-height: 1.6;
 }
 
 #exploreproducts {
@@ -1192,7 +1189,6 @@ main {
 .info-question p {
     margin-bottom: 0;
     color: #d0d0d0;
-    line-height: 1.7;
 }
 
 .info-panel p + p {
@@ -1222,16 +1218,10 @@ main {
     color: #d0d0d0;
 }
 
-/* Community page */
-.community-page {
-    padding: 48px 6%;
-    background: #080D14;
-    color: #fff;
-}
 
-.community-container {
-    max-width: 1100px;
-    margin: 0 auto;
+.community-page {
+    background: black;
+    color: #fff;
 }
 
 .community-hero,
@@ -1240,13 +1230,28 @@ main {
 }
 
 .community-hero {
+    display: flex;
+    min-height: 60vh;
+    flex-direction: column;
+    justify-content: center;
     padding: 48px 20px;
     border-radius: 20px;
-    background: #141414;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65)),
+        url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    transition: 0.8s ease;
+}
+
+.community-hero:hover {
+    border: 2px solid silver;
+    border-radius: 30px;
+    transform: scale(0.98);
 }
 
 .community-label {
-    color: #d0d0d0;
+    color: #8EC5FF;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 1px;
@@ -1254,18 +1259,19 @@ main {
 
 .community-hero h1 {
     margin: 12px 0;
-    font-size: 42px;
+    font-family: monospace;
+    font-weight: 700;
+    text-transform: uppercase;
 }
 
 .community-hero h1 span {
-    color: #d0d0d0;
+    color: #8EC5FF;
 }
 
 .community-intro {
     max-width: 600px;
     margin: 0 auto 20px;
     color: #c5c5c5;
-    line-height: 1.6;
 }
 
 .community-status {
@@ -1273,7 +1279,7 @@ main {
     padding: 9px 16px;
     border: 1px solid #555;
     border-radius: 20px;
-    background: #1b1b1b;
+    background: black;
     color: #e5e5e5;
 }
 
@@ -1289,32 +1295,23 @@ main {
 .community-card p,
 .community-note p {
     color: #c5c5c5;
-    line-height: 1.6;
 }
 
 .community-section-heading h2 {
     font-size: 32px;
 }
 
-.community-cards {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-
 .community-card {
-    flex: 1 1 240px;
-    min-width: 0;
     padding: 18px;
-    border: 1px solid #333;
+    border: 1px solid #263B52;
     border-radius: 16px;
-    background: #151515;
+    background: black;
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .community-card:hover {
     transform: translateY(-4px);
-    border-color: #888;
+    border-color: #8EC5FF;
 }
 
 .community-card-image {
@@ -1336,9 +1333,8 @@ main {
 
 .community-note {
     padding: 24px;
-    border-left: 3px solid #777;
     border-radius: 8px;
-    background: #171717;
+    background: #111D2B;
     text-align: center;
 }
 
@@ -1348,17 +1344,23 @@ main {
 
 .community-link {
     display: inline-block;
-    margin-top: 8px;
-    color: #ddd;
+    margin-top: 12px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: #2563EB;
+    color: white;
     font-weight: bold;
-    transition: color 0.2s ease;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .community-link:hover {
-    color: #fff;
+    transform: translateY(-2px);
+    background: #1D4ED8;
+    color: white;
 }
 
 .community-link:focus-visible {
-    outline: 2px solid #ddd;
+    outline: 2px solid #8EC5FF;
     outline-offset: 4px;
 }
