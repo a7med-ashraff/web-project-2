@@ -1131,3 +1131,90 @@ main {
     font-size: 14px;
     text-align: center;
 }
+
+.info-page {
+    padding-bottom: 80px;
+    color: white;
+    background: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.info-hero {
+    display: flex;
+    min-height: 320px;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 48px;
+    padding: 48px 24px;
+    background-image: url(../images/faded_gallery-GuB2CI8-8JM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.info-hero h1 {
+    margin-bottom: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.info-hero > p:last-child {
+    margin-bottom: 0;
+    color: #c5c5c5;
+    font-size: 18px;
+}
+
+.info-content {
+    width: calc(100% - 48px);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.info-panel,
+.info-question {
+    margin-bottom: 20px;
+    padding: 24px;
+    border: 1px solid #444;
+    border-radius: 10px;
+    background: #111;
+}
+
+.info-panel h2 {
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.info-panel p,
+.info-question p {
+    margin-bottom: 0;
+    color: #d0d0d0;
+    line-height: 1.7;
+}
+
+.info-panel p + p {
+    margin-top: 12px;
+}
+
+.info-page a {
+    color: #e2d5ec;
+}
+
+.info-question summary {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.info-question p {
+    margin-top: 14px;
+}
+
+.info-notice {
+    margin-bottom: 20px;
+    padding: 16px 20px;
+    border-left: 3px solid #aaa;
+    background: #161616;
+    color: #d0d0d0;
+}
