@@ -1242,11 +1242,11 @@ main {
 .community-hero {
     padding: 48px 20px;
     border-radius: 20px;
-    background: linear-gradient(180deg, #14263D, #080D14);
+    background: #141414;
 }
 
 .community-label {
-    color: #8EC5FF;
+    color: #d0d0d0;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 1px;
@@ -1258,7 +1258,7 @@ main {
 }
 
 .community-hero h1 span {
-    color: #8EC5FF;
+    color: #d0d0d0;
 }
 
 .community-intro {
@@ -1271,10 +1271,10 @@ main {
 .community-status {
     display: inline-block;
     padding: 9px 16px;
-    border: 1px solid #315C84;
+    border: 1px solid #555;
     border-radius: 20px;
-    background: #142A40;
-    color: #D5E9FF;
+    background: #1b1b1b;
+    color: #e5e5e5;
 }
 
 .community-preview {
@@ -1306,15 +1306,15 @@ main {
     flex: 1 1 240px;
     min-width: 0;
     padding: 18px;
-    border: 1px solid #263B52;
+    border: 1px solid #333;
     border-radius: 16px;
-    background: #111D2B;
+    background: #151515;
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .community-card:hover {
     transform: translateY(-4px);
-    border-color: #8EC5FF;
+    border-color: #888;
 }
 
 .community-card-image {
@@ -1336,9 +1336,9 @@ main {
 
 .community-note {
     padding: 24px;
-    border-left: 3px solid #8EC5FF;
+    border-left: 3px solid #777;
     border-radius: 8px;
-    background: #142439;
+    background: #171717;
     text-align: center;
 }
 
@@ -1349,7 +1349,7 @@ main {
 .community-link {
     display: inline-block;
     margin-top: 8px;
-    color: #9BCBFA;
+    color: #ddd;
     font-weight: bold;
     transition: color 0.2s ease;
 }
@@ -1359,6 +1359,6 @@ main {
 }
 
 .community-link:focus-visible {
-    outline: 2px solid #8EC5FF;
+    outline: 2px solid #ddd;
     outline-offset: 4px;
 }
