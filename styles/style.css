@@ -1221,3 +1221,144 @@ main {
     background: #161616;
     color: #d0d0d0;
 }
+
+/* Community page */
+.community-page {
+    padding: 48px 6%;
+    background: #09080b;
+    color: #fff;
+}
+
+.community-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.community-hero,
+.community-section-heading {
+    text-align: center;
+}
+
+.community-hero {
+    padding: 48px 20px;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #1d1428, #09080b);
+}
+
+.community-label {
+    color: #bf85e8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.community-hero h1 {
+    margin: 12px 0;
+    font-size: 42px;
+}
+
+.community-hero h1 span {
+    color: #bf85e8;
+}
+
+.community-intro {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    color: #c5c5c5;
+    line-height: 1.6;
+}
+
+.community-status {
+    display: inline-block;
+    padding: 9px 16px;
+    border: 1px solid #70458f;
+    border-radius: 20px;
+    background: #21152b;
+    color: #e4c9f5;
+}
+
+.community-preview {
+    padding: 48px 0;
+}
+
+.community-section-heading {
+    margin-bottom: 24px;
+}
+
+.community-section-heading > p:last-child,
+.community-card p,
+.community-note p {
+    color: #c5c5c5;
+    line-height: 1.6;
+}
+
+.community-section-heading h2 {
+    font-size: 32px;
+}
+
+.community-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.community-card {
+    flex: 1 1 240px;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid #30263a;
+    border-radius: 16px;
+    background: #15121a;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.community-card:hover {
+    transform: translateY(-4px);
+    border-color: #bf85e8;
+}
+
+.community-card-image {
+    display: block;
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.community-card h3 {
+    margin: 18px 0 8px;
+    font-size: 20px;
+}
+
+.community-card p {
+    margin: 0;
+}
+
+.community-note {
+    padding: 24px;
+    border-left: 3px solid #bf85e8;
+    border-radius: 8px;
+    background: #17121e;
+    text-align: center;
+}
+
+.community-note h2 {
+    font-size: 24px;
+}
+
+.community-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #d6a8f3;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.community-link:hover {
+    color: #fff;
+}
+
+.community-link:focus-visible {
+    outline: 2px solid #bf85e8;
+    outline-offset: 4px;
+}
