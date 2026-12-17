@@ -14,7 +14,7 @@ body.home-page {
     min-height: 100vh;
 }
 #logintitle{
-    color: #4B0082;
+    color: #2563EB;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 2.25rem;
     margin-bottom: 0.35rem;
@@ -29,12 +29,12 @@ body.home-page {
     background: url(../images/wallpaperswide.com-colorful-abstract-wave-white-background-design-wallpaper-1920x1080.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    box-shadow: 0 24px 60px rgba(34, 14, 41, 0.28);
+    box-shadow: 0 24px 60px rgba(13, 33, 54, 0.28);
 }
 #logincard .logo{
     align-self: flex-start;
     margin-bottom: 1rem;
-    color: #220E29ff;
+    color: #13283F;
 }
 #logincard #logoname{
     font-size: 1.25rem;
@@ -102,7 +102,7 @@ label {
 #confirmPassInput:not(:placeholder-shown) ~ label {
     top: 12px;
     font-size: 0.78rem;
-    color: #4B0082;
+    color: #2563EB;
 }
 #confirmPassInput{
     border-radius: 25px;
@@ -158,10 +158,10 @@ hr{
     width: 100%;
 }
 #registerbtn{
-    color: #4B0082;
+    color: #2563EB;
 }
 #registerbtn:active{
-    color: #37005f;
+    color: #1D4ED8;
 }
 .frameheader{
     display: block;
@@ -238,7 +238,7 @@ hr{
     left: 0;
     width: 0;
     height: 2px;
-    background: #4B0082;
+    background: #2563EB;
     transition: 0.25s ease;
 }
 
@@ -322,7 +322,7 @@ hr{
 
 .footer-links a:hover,
 .footer-bottom a:hover {
-    color: #4B0082;
+    color: #2563EB;
     text-decoration: underline;
 }
 
@@ -363,17 +363,17 @@ hr{
     object-fit: cover;
 }
 #buygamebtn{
-    background-color: #4B0082;
+    background-color: #2563EB;
     color: white;
-    border: 1px solid #4B0082;
+    border: 1px solid #2563EB;
     transition: 0.3s ease;
     cursor: pointer;
 
 }
 #buygamebtn:hover{
     background-color: transparent;
-    border: 1px solid #4B0082;
-    color: #4B0082;
+    border: 1px solid #2563EB;
+    color: #2563EB;
 }
 .home-cta-link{
     display: inline-flex;
@@ -385,7 +385,7 @@ hr{
     width: 200px;
     height: 50px;
     border: none;
-    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    background: radial-gradient(circle, rgba(186, 230, 253, 1) 0%, rgba(148, 187, 233, 1) 100%);
     font-size: 1rem;
     color: white;
     position: relative;
@@ -447,7 +447,7 @@ hr{
     width: 200px;
     height: 50px;
     border: none;
-    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    background: radial-gradient(circle, rgba(186, 230, 253, 1) 0%, rgba(148, 187, 233, 1) 100%);
     font-size: 1rem;
     color: white;
     position: relative;
@@ -603,7 +603,7 @@ hr{
 }
 
 .hero-text h2 {
-    color: #4B0082;
+    color: #2563EB;
     font-size: 30px;
     margin-bottom: 25px;
 }
@@ -617,9 +617,9 @@ hr{
 .hero-btn {
     margin-top: 25px;
     padding: 15px 35px;
-    background-color: #4B0082;
+    background-color: #2563EB;
     color: white;
-    border: 2px solid #4B0082;
+    border: 2px solid #2563EB;
     border-radius: 5px;
     font-size: 16px;
     font-weight: bold;
@@ -636,9 +636,9 @@ hr{
 .hero-btn {
     margin-top: 25px;
     padding: 10px 10px;
-    background-color: #4B0082;
+    background-color: #2563EB;
     color: white;
-    border: 2px solid #4B0082;
+    border: 2px solid #2563EB;
     border-radius: 30px;
     font-size: 16px;
     cursor: pointer;
@@ -655,7 +655,7 @@ hr{
     background-color: transparent;
     color: white;
     transform: translateY(-4px);
-    color: #4B0082;
+    color: #2563EB;
 }
 
 
@@ -703,7 +703,7 @@ main {
 }
 
 .product-label {
-    color: #4B0082;
+    color: #2563EB;
 }
 
 .product-info h2 {
@@ -729,7 +729,7 @@ main {
 }
 
 .product-info button {
-    background-color: #4B0082;
+    background-color: #2563EB;
     color: white;
     border: none;
     padding: 15px 55px;
@@ -739,7 +739,7 @@ main {
 }
 
 .product-info button:hover {
-    background-color: #6D28D9;
+    background-color: #1D4ED8;
 }
 
 .delivery {
@@ -782,7 +782,7 @@ main {
 }
 
 .feature {
-    background-color: #2B1B45;
+    background-color: #142B45;
     padding: 25px;
     width: 100%;
     height: 100%;
@@ -791,7 +791,7 @@ main {
 }
 
 .feature h3 {
-    color: #4B0082;
+    color: #2563EB;
 }
 
 .feature p {
@@ -820,7 +820,7 @@ main {
 
 .productFeatureButton {
     display: inline-block;
-    background-color: #2B1B45;
+    background-color: #142B45;
     color: white;
     padding: 12px;
 }
@@ -879,7 +879,7 @@ main {
 }
 
 .productFeatureButton:hover {
-    background-color: #4a2d70;
+    background-color: #1E4F7A;
     transform: translateY(-2px);
 }
 
@@ -912,7 +912,7 @@ main {
 }
 
 .game-description h2 {
-    color: #bf85e8;
+    color: #8EC5FF;
     font-size: 24px;
     margin-bottom: 15px;
 }
@@ -931,21 +931,21 @@ main {
 }
 
 .info-item {
-    background: #17151c;
-    border: 1px solid #392331;
+    background: #17202B;
+    border: 1px solid #293D52;
     border-radius: 15px;
     padding: 20px;
     transition: 0.3s;
 }
 
 .info-item:hover {
-    background: #241722;
-    border-color: #bf85e8;
+    background: #162B40;
+    border-color: #8EC5FF;
     transform: translateY(-5px);
 }
 
 .info-item h3 {
-    color: #bf85e8;
+    color: #8EC5FF;
     font-size: 14px;
     margin-bottom: 10px;
 }
@@ -962,7 +962,7 @@ main {
 }
 
 .faq-label {
-    color: #4B0082;
+    color: #2563EB;
     font-weight: bold;
 }
 
@@ -976,7 +976,7 @@ main {
 }
 
 .faq-item {
-    background-color: #2B1B45;
+    background-color: #142B45;
     padding: 20px;
     margin-bottom: 15px;
     border-radius: 10px;
@@ -999,25 +999,25 @@ main {
     max-width: 80rem;
     margin: 2rem auto;
     padding: 2rem;
-    border: 2px solid #bf85e8;
+    border: 2px solid #8EC5FF;
     border-radius: 12px;
     text-align: center;
     color: white;
 }
 #exploreproducts a:hover{
-    color: #2B1B45;
+    color: #142B45;
 }
 #exploregames {
     max-width: 80rem;
     margin: 2rem auto;
     padding: 2rem;
-    border: 2px solid #bf85e8;
+    border: 2px solid #8EC5FF;
     border-radius: 12px;
     text-align: center;
     color: white;
 }
 #exploregames a:hover{
-    color: #2B1B45;
+    color: #142B45;
 }
 
 .subscriptions-page {
@@ -1043,7 +1043,7 @@ main {
 
 .subscriptions-eyebrow,
 .subscription-tier {
-    color: #e2d5ec;
+    color: #DCEBFA;
     font-size: 13px;
     font-weight: 700;
 }
@@ -1225,7 +1225,7 @@ main {
 /* Community page */
 .community-page {
     padding: 48px 6%;
-    background: #09080b;
+    background: #080D14;
     color: #fff;
 }
 
@@ -1242,11 +1242,11 @@ main {
 .community-hero {
     padding: 48px 20px;
     border-radius: 20px;
-    background: linear-gradient(180deg, #1d1428, #09080b);
+    background: linear-gradient(180deg, #14263D, #080D14);
 }
 
 .community-label {
-    color: #bf85e8;
+    color: #8EC5FF;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 1px;
@@ -1258,7 +1258,7 @@ main {
 }
 
 .community-hero h1 span {
-    color: #bf85e8;
+    color: #8EC5FF;
 }
 
 .community-intro {
@@ -1271,10 +1271,10 @@ main {
 .community-status {
     display: inline-block;
     padding: 9px 16px;
-    border: 1px solid #70458f;
+    border: 1px solid #315C84;
     border-radius: 20px;
-    background: #21152b;
-    color: #e4c9f5;
+    background: #142A40;
+    color: #D5E9FF;
 }
 
 .community-preview {
@@ -1306,15 +1306,15 @@ main {
     flex: 1 1 240px;
     min-width: 0;
     padding: 18px;
-    border: 1px solid #30263a;
+    border: 1px solid #263B52;
     border-radius: 16px;
-    background: #15121a;
+    background: #111D2B;
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .community-card:hover {
     transform: translateY(-4px);
-    border-color: #bf85e8;
+    border-color: #8EC5FF;
 }
 
 .community-card-image {
@@ -1336,9 +1336,9 @@ main {
 
 .community-note {
     padding: 24px;
-    border-left: 3px solid #bf85e8;
+    border-left: 3px solid #8EC5FF;
     border-radius: 8px;
-    background: #17121e;
+    background: #142439;
     text-align: center;
 }
 
@@ -1349,7 +1349,7 @@ main {
 .community-link {
     display: inline-block;
     margin-top: 8px;
-    color: #d6a8f3;
+    color: #9BCBFA;
     font-weight: bold;
     transition: color 0.2s ease;
 }
@@ -1359,6 +1359,6 @@ main {
 }
 
 .community-link:focus-visible {
-    outline: 2px solid #bf85e8;
+    outline: 2px solid #8EC5FF;
     outline-offset: 4px;
 }
