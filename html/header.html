@@ -22,11 +22,17 @@
                 <a href="subscriptions.html" target="_top">Plans</a>
                 <a href="#" target="_top">Community</a>
             </nav>
-            <div class="main-nav flex-shrink-0">
-                <a href="#">
-                    <span class="d-sm-none">Me</span>
-                    <span class="d-none d-sm-inline">My Profile</span>
-                </a>
+            <div class="currency-control flex-shrink-0">
+                <label class="visually-hidden" for="currencySelector">Display prices in</label>
+                <select id="currencySelector" class="currency-selector" aria-label="Display prices in">
+                    <option value="USD">USD</option>
+                    <option value="EGP">EGP</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                    <option value="CAD">CAD</option>
+                    <option value="AUD">AUD</option>
+                    <option value="JPY">JPY</option>
+                </select>
             </div>
         </div>
     </header>

@@ -247,6 +247,27 @@ hr{
     width: 100%;
 }
 
+.currency-control {
+    display: flex;
+    align-items: center;
+}
+
+.currency-selector {
+    width: 76px;
+    padding: 6px 8px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: #111;
+    color: #eee;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.currency-selector:focus-visible {
+    outline: 2px solid #aaa;
+    outline-offset: 2px;
+}
+
 .main-footer {
     background: #080808;
     border-top: 1px solid #222;
@@ -1037,7 +1058,7 @@ button:hover {
 }
 
 .subscription-plans {
-    margin: 0 auto;
+    justify-content: center;
 }
 
 .subscription-card {
@@ -1083,13 +1104,6 @@ button:hover {
     color: #e5e5e5;
 }
 
-.subscription-card li::before {
-    content: "✓";
-    margin-right: 11px;
-    color: #ddd;
-    font-weight: 700;
-}
-
 .subscription-button {
     display: inline-flex;
     justify-content: center;
@@ -1103,7 +1117,7 @@ button:hover {
     color: black;
     font-weight: 700;
     text-decoration: none;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition: 0.2s ease
 }
 
 .subscription-button:hover {
