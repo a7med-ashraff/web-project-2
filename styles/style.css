@@ -978,4 +978,20 @@ button:hover {
     border: 2px solid #bf85e8;
     border-radius: 12px;
     text-align: center;
+    color: white;
+}
+#exploreproducts a:hover{
+    color: #2B1B45;
+}
+#exploregames {
+    max-width: 80rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 2px solid #bf85e8;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+#exploregames a:hover{
+    color: #2B1B45;
 }
