@@ -725,7 +725,7 @@ main {
     font-weight: bold;
 }
 
-button {
+.product-info button {
     background-color: #4B0082;
     color: white;
     border: none;
@@ -735,7 +735,7 @@ button {
     cursor: pointer;
 }
 
-button:hover {
+.product-info button:hover {
     background-color: #6D28D9;
 }
 
