@@ -9,7 +9,7 @@
 </head>
 <body class="d-flex align-items-center justify-content-center min-vh-100 p-3" id="loginpagebody">
     <main class="card" id="logincard">
-        <a href="home.html" class="logo" aria-label="Swirl home">
+        <a href="home.html" class="logo">
             <span class="icon"><img class="icon" src="../images/darkmodelogo1.svg" alt="logo"></span>
             <span id="logoname" class="text-white">Swirl</span>
         </a>
@@ -25,17 +25,17 @@
             </div>
             <div class="auth-field">
                 <div id="inputbox">
-                    <input type="password" class="form-control" placeholder=" " id="passInput" name="password" autocomplete="new-password" aria-describedby="passwordRequirements" required>
+                    <input type="password" class="form-control" placeholder=" " id="passInput" name="password" autocomplete="new-password" required>
                     <label for="passInput">Password</label>
                 </div>
-                <p class="password-popup" id="passwordRequirements" aria-live="polite"></p>
+                <p class="password-popup" id="passwordRequirements"></p>
             </div>
             <div class="auth-field">
                 <div id="inputbox">
-                    <input type="password" class="form-control" placeholder=" " id="confirmPassInput" name="confirmPassword" autocomplete="new-password" aria-describedby="confirmPasswordFeedback" required>
+                    <input type="password" class="form-control" placeholder=" " id="confirmPassInput" name="confirmPassword" autocomplete="new-password" required>
                     <label for="confirmPassInput">Confirm Password</label>
                 </div>
-                <p class="password-popup" id="confirmPasswordFeedback" aria-live="polite"></p>
+                <p class="password-popup" id="confirmPasswordFeedback"></p>
             </div>
             <button type="submit" class="rounded-pill" id="loginbtn">Create account</button>
         </form>

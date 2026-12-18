@@ -81,7 +81,6 @@ window.addEventListener("load", () => {
         } else {
             showFeedback(feedback, "Passwords do not match.", false);
         }
-
         return match;
     }
     password.addEventListener("input", () => {
