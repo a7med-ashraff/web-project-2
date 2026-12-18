@@ -20,19 +20,24 @@
         </header>
         <form id="registerForm" class="auth-form">
             <div id="inputbox">
-                <input class="form-control" type="text" placeholder=" " id="nameInput" name="username">
+                <input class="form-control" type="text" placeholder=" " id="nameInput" name="username" autocomplete="username" required>
                 <label for="nameInput">Username</label>
             </div>
-            <div id="inputbox">
-                <input type="password" class="form-control" placeholder=" " id="passInput" name="password">
-                <label for="passInput">Password</label>
+            <div class="auth-field">
+                <div id="inputbox">
+                    <input type="password" class="form-control" placeholder=" " id="passInput" name="password" autocomplete="new-password" aria-describedby="passwordRequirements" required>
+                    <label for="passInput">Password</label>
+                </div>
+                <p class="password-popup" id="passwordRequirements" aria-live="polite"></p>
             </div>
-            <div id="inputbox">
-                <input type="password" class="form-control" placeholder=" " id="confirmPassInput" name="confirmPassword" >
-                <label for="confirmPassInput">Confirm Password</label>
+            <div class="auth-field">
+                <div id="inputbox">
+                    <input type="password" class="form-control" placeholder=" " id="confirmPassInput" name="confirmPassword" autocomplete="new-password" aria-describedby="confirmPasswordFeedback" required>
+                    <label for="confirmPassInput">Confirm Password</label>
+                </div>
+                <p class="password-popup" id="confirmPasswordFeedback" aria-live="polite"></p>
             </div>
             <button type="submit" class="rounded-pill" id="loginbtn">Create account</button>
-            <p class="auth-error" id="authError" role="alert" aria-live="polite"></p>
         </form>
         <div class="auth-footer">
             <span>Already have an account?</span>

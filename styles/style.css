@@ -142,6 +142,34 @@ label {
     text-align: center;
     color: #667085;
 }
+.auth-field {
+    margin-bottom: 0.9rem;
+}
+.auth-field #inputbox {
+    margin-bottom: 0.65rem;
+}
+.password-popup {
+    display: none;
+    margin: 0;
+    padding: 8px 12px;
+    border: 1px solid #9abfe3;
+    border-radius: 10px;
+    background: #edf5fd;
+    color: #24425e;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+#loginFeedback {
+    margin-top: 0.75rem;
+}
+.password-popup.is-visible {
+    display: block;
+}
+.password-popup.is-valid {
+    border-color: #2563EB;
+    background: #e8f2ff;
+    color: #1d4ed8;
+}
 .changethemebtn{
     border: none;
     border-radius: 100%;
@@ -416,26 +444,19 @@ hr{
     background-repeat: no-repeat;
     min-height: 72vh;
     padding: 64px 24px;
-    border-radius: 24px;
-    transition: 0.5s ease;
+    transition: 0.8s ease;
 }
 
 .homepagesection1 {
-    background-image:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.24)),
-        url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
+    background-image: url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
 }
 
 .homepagesection2 {
-    background-image:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0.3)),
-        url(../images/faded_gallery-GuB2CI8-8JM-unsplash.jpg);
+    background-image: url(../images/faded_gallery-GuB2CI8-8JM-unsplash.jpg);
 }
 
 .homepagesection3 {
-    background-image:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0.3)),
-        url(../images/faded_gallery-VQPQHFr8KsQ-unsplash.jpg);
+    background-image: url(../images/faded_gallery-VQPQHFr8KsQ-unsplash.jpg);
 }
 
 .homepagesection1:hover,
@@ -443,7 +464,7 @@ hr{
 .homepagesection3:hover {
     border: 1px solid silver;
     border-radius: 24px;
-    transform: scale(0.99);
+    transform: scale(0.92);
 }
 
 .home-feature-heading {
@@ -574,24 +595,15 @@ hr{
 }
 
 .home-carousel-section #enjoycarousel1 {
-    aspect-ratio: auto;
-    background-image:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.76), rgba(0, 0, 0, 0.22)),
-        url(../Images/cloudgaming.jpeg);
+    background-image: url(../Images/cloudgaming.jpeg);
 }
 
 .home-carousel-section #enjoycarousel2 {
-    aspect-ratio: auto;
-    background-image:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.76), rgba(0, 0, 0, 0.22)),
-        url(../Images/ecosystem.webp);
+    background-image: url(../Images/ecosystem.webp);
 }
 
 .home-carousel-section #enjoycarousel3 {
-    aspect-ratio: auto;
-    background-image:
-        linear-gradient(90deg, rgba(0, 0, 0, 0.76), rgba(0, 0, 0, 0.22)),
-        url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
+    background-image: url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
 }
 
 .home-carousel-panel h3 {

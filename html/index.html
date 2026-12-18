@@ -25,24 +25,30 @@
             <br>
             <br>
         </div>
-        <div class="row">
-            <div class="col-12" id="inputbox">
-                <input class="form-control" type="text" placeholder=" " id="nameInput">
-                <label for="nameInput">Username</label>
+        <form id="loginForm" action="home.html" novalidate>
+            <div class="row">
+                <div class="col-12" id="inputbox">
+                    <input class="form-control" type="text" placeholder=" " id="nameInput" autocomplete="username" required>
+                    <label for="nameInput">Username</label>
+                </div>
             </div>
-        </div>
-        <div class="row">
-            <div class="col-12" id="inputbox">
-                <input class="form-control" type="password" placeholder=" " id="passInput">
-                <label for="passInput">Password</label>
+            <div class="row">
+                <div class="col-12" id="inputbox">
+                    <input class="form-control" type="password" placeholder=" " id="passInput" autocomplete="current-password" required>
+                    <label for="passInput">Password</label>
+                </div>
             </div>
-        </div>
-        <div class="row">
-            <div class="col">
-                <button class="rounded-pill" id="loginbtn">Sign In</button>
+            <div class="row">
+                <div class="col">
+                    <button type="submit" class="rounded-pill" id="loginbtn">Sign In</button>
+                </div>
             </div>
-
-        </div>
+            <div class="row">
+                <div class="col">
+                    <p class="password-popup" id="loginFeedback" aria-live="polite"></p>
+                </div>
+            </div>
+        </form>
         <br>
         <div class="row">
             <div class="auth-footer col">
