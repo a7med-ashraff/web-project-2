@@ -1691,3 +1691,74 @@ main {
 .ecosystem-card .card-title {
     color: #8EC5FF;
 }
+html, body {
+    background-color: #121212 !important;
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+.faq-page {
+    background-color: #121212;
+    max-width: 100%;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 50px 6%;
+}
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.faq-heading h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.faq-heading p {
+    color: #bdbdbd;
+}
+
+.faq-item {
+    border: 1px solid silver;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+.faq-item details {
+    background-color: transparent;
+}
+
+.faq-item summary {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-item p {
+    color: #bdbdbd;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.faq-item details[open] summary {
+    margin-bottom: 10px;
+}
+
+.frameheader {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+.framefooter {
+    display: block;
+    width: 100%;
+    border: none;
+}
