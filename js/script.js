@@ -101,6 +101,7 @@ window.addEventListener("load", () => {
 
     if (loginForm && loginFeedback && username && password) {
         loginForm.addEventListener("submit", (event) => {
+            event.preventDefault();
             const usernameIsEmpty = username.value.trim() === "";
             const passwordIsEmpty = password.value.trim() === "";
 
