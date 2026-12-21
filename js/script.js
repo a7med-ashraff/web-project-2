@@ -8,6 +8,96 @@ window.addEventListener("load", () => {
     const confirmPassword = document.getElementById("confirmPassInput");
     const requirements = document.getElementById("passwordRequirements");
     const feedback = document.getElementById("confirmPasswordFeedback");
+    const wishlistEditor = document.getElementById("wishlistEditor");
+
+    if (wishlistEditor) {
+        const gameInput = document.getElementById("gameWishlistInput");
+        const genreInput = document.getElementById("genreWishlistInput");
+        const list = document.getElementById("wishlistItems");
+        const template = document.getElementById("wishlistItemTemplate");
+        const addButton = document.getElementById("wishlistAddButton");
+        const updateButton = document.getElementById("wishlistUpdateButton");
+        const cancelButton = document.getElementById("wishlistCancelButton");
+        let editingEntry = null;
+
+        function resetForm() {
+            editingEntry = null;
+            gameInput.value = "";
+            genreInput.value = "";
+            updateButton.classList.add("d-none");
+            cancelButton.classList.add("d-none");
+        }
+
+        function editEntry(entry) {
+            editingEntry = entry;
+            gameInput.value = entry.querySelector("[data-game]").textContent;
+            genreInput.value = entry.querySelector("[data-genre]").textContent;
+            updateButton.classList.remove("d-none");
+            cancelButton.classList.remove("d-none");
+            gameInput.focus();
+        }
+
+        function removeEntry(entry) {
+            if (editingEntry === entry) {
+                resetForm();
+            }
+            entry.remove();
+        }
+
+        cancelButton.addEventListener("click", resetForm);
+        addButton.addEventListener("click", () => {
+            const game = gameInput.value.trim();
+            const genre = genreInput.value.trim();
+
+            if (!game) {
+                gameInput.focus();
+                return;
+            }
+
+            if (!genre) {
+                genreInput.focus();
+                return;
+            }
+
+            const entry = template.content.firstElementChild.cloneNode(true);
+            entry.querySelector("[data-game]").textContent = game;
+            entry.querySelector("[data-genre]").textContent = genre;
+
+            entry.querySelector("[data-edit]").addEventListener("click", () => {
+                editEntry(entry);
+            });
+
+            entry.querySelector("[data-remove]").addEventListener("click", () => {
+                removeEntry(entry);
+            });
+
+            list.appendChild(entry);
+            resetForm();
+        });
+
+        updateButton.addEventListener("click", () => {
+            if (!editingEntry) {
+                return;
+            }
+
+            const game = gameInput.value.trim();
+            const genre = genreInput.value.trim();
+
+            if (!game) {
+                gameInput.focus();
+                return;
+            }
+
+            if (!genre) {
+                genreInput.focus();
+                return;
+            }
+
+            editingEntry.querySelector("[data-game]").textContent = game;
+            editingEntry.querySelector("[data-genre]").textContent = genre;
+            resetForm();
+        });
+    }
 
     if (loginForm && loginFeedback && username && password) {
         loginForm.addEventListener("submit", (event) => {

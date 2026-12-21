@@ -151,6 +151,33 @@
   </section>
 </div>
 
+<section class="container my-3">
+  <h2 id="wishlistHeading" class="fw-bold mb-2">MY WISHLIST</h2>
+  <div id="wishlistEditor" class="d-flex flex-column flex-sm-row gap-2">
+    <label class="visually-hidden" for="gameWishlistInput">Game</label>
+    <input id="gameWishlistInput" class="form-control form-control-sm" type="text" placeholder="Game">
+    <label class="visually-hidden" for="genreWishlistInput">Genre</label>
+    <input id="genreWishlistInput" class="form-control form-control-sm" type="text" placeholder="Genre">
+    <button id="wishlistAddButton" class="btn btn-primary btn-sm" type="button">Add</button>
+    <button id="wishlistUpdateButton" class="btn btn-success btn-sm d-none" type="button">Update</button>
+    <button id="wishlistCancelButton" class="btn btn-outline-secondary btn-sm d-none" type="button">Cancel</button>
+  </div>
+  <ul id="wishlistItems" class="list-unstyled mb-0 mt-2"></ul>
+  <template id="wishlistItemTemplate">
+    <li class="d-flex justify-content-between align-items-center gap-2 border-bottom py-1">
+      <div class="d-flex gap-2">
+        <span data-game class="fw-semibold"></span>
+        <span>—</span>
+        <span data-genre></span>
+      </div>
+      <div class="d-flex gap-1">
+        <button data-edit class="btn btn-outline-secondary btn-sm" type="button">Edit</button>
+        <button data-remove class="btn btn-outline-danger btn-sm" type="button">Remove</button>
+      </div>
+    </li>
+  </template>
+</section>
+
 <div class="h2 m-5"><h2 id="enjoyswirl">ENJOY MORE WAYS TO USE SWIRL</h2></div>
   <div id="carouselExampleContent" class="carousel slide">
   <div class="carousel-inner ">
@@ -207,6 +234,7 @@
 
   <iframe src="footer.html" class="framefooter" frameborder="0"></iframe>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="../js/script.js"></script>
 
 </body>
 </html>
