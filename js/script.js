@@ -111,7 +111,7 @@ window.addEventListener("load", () => {
             } else if (passwordIsEmpty) {
                 loginFeedback.textContent = "Enter a password.";
             } else {
-                window.location.href = "home.html";
+                window.location.href = loginForm.action;
             }
 
             if (usernameIsEmpty || passwordIsEmpty) {

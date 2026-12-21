@@ -357,7 +357,7 @@ hr{
     gap: 25px;
 }
 #carouselExampleDark{
-    background-image: url("../Images/cataloghero.jpg");
+    background-image: url("../images/cataloghero.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -612,11 +612,11 @@ hr{
 }
 
 .home-carousel-section #enjoycarousel1 {
-    background-image: url(../Images/cloudgaming.jpeg);
+    background-image: url(../images/cloudgaming.jpeg);
 }
 
 .home-carousel-section #enjoycarousel2 {
-    background-image: url(../Images/ecosystem.webp);
+    background-image: url(../images/ecosystem.webp);
 }
 
 .home-carousel-section #enjoycarousel3 {
@@ -665,13 +665,13 @@ hr{
 }
 
 #enjoycarousel1{
-    background-image: url(../Images/cloudgaming.jpeg);
+    background-image: url(../images/cloudgaming.jpeg);
 }
 #enjoycarousel2{
-    background-image: url(../Images/ecosystem.webp);
+    background-image: url(../images/ecosystem.webp);
 }
 #enjoycarousel3{
-    background-image: url(../Images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
+    background-image: url(../images/faded_gallery-f5V1-RgZu18-unsplash.jpg);
 }
 
 #carouselExampleContent{
@@ -1611,11 +1611,11 @@ main {
 }
 
 .cloud-big-screen {
-    background-image: url("../Images/tv2.jpg");
+    background-image: url("../images/tv2.jpg");
 }
 
 .cloud-on-the-go {
-    background-image: url("../Images/onthego.jpg");
+    background-image: url("../images/onthego.jpg");
     
 }
 
